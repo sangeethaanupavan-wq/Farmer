@@ -1,0 +1,6 @@
+{
+  "name": "FarmDirect",
+  "description": "Local Farmer Management System: Direct Farm-to-Customer Booking and Pickup Platform. From Local Farms to Your Hands - Fresh, Direct and Fair.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
